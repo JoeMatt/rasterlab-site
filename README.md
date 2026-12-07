@@ -1,6 +1,6 @@
 # RasterLab website
 
-[![Pages deploy](https://github.com/JoeMatt/rasterlab-site/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/JoeMatt/rasterlab-site/actions/workflows/406450469)
+[![Pages deploy](https://github.com/JoeMatt/rasterlab-site/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/JoeMatt/rasterlab-site/actions/workflows/pages/pages-build-deployment)
 [![Discussions](https://img.shields.io/badge/GitHub-Discussions-57606a?logo=github)](https://github.com/JoeMatt/rasterlab-site/discussions)
 
 Static marketing and App Store compliance site for RasterLab, the retro shader camera app by Matti Media LLC.
