@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RasterLab Support</title>
-<meta name="description" content="Help, FAQ and troubleshooting for the RasterLab retro shader camera app.">
+<meta name="description" content="Help, FAQ and troubleshooting for the RasterLab live filter camera app.">
 <meta name="theme-color" content="#04210d">
 <link rel="icon" href="../assets/app-icon-512.png" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -51,7 +51,7 @@
     <h2 id="getting-started">Getting started</h2>
     <ol class="list">
       <li>Open RasterLab and allow <strong>Camera</strong> access. Allow <strong>Microphone</strong> if you want sound in videos.</li>
-      <li>Swipe <strong>left</strong> anywhere on the viewfinder to jump to a random shader, or open the filter browser to search the catalog by name, console or style.</li>
+      <li>Swipe <strong>left</strong> anywhere on the viewfinder to jump to a random shader, or open the filter browser to search the catalog by name or style.</li>
       <li>Swipe <strong>right</strong> to step back through the shaders you have already tried.</li>
       <li>Tap the shutter for a photo, or hold or tap the record control for video. The filter you see is what gets saved.</li>
       <li>Allow <strong>Photo Library</strong> access when asked so captures can be saved to Photos.</li>
@@ -60,16 +60,16 @@
     <h2 id="faq">Frequently asked questions</h2>
 
     <details><summary>Are the filters applied after recording?</summary><div class="body"><p>No. RasterLab renders the shader on the GPU during preview and writes that filtered output directly while recording. There is no separate export or processing step, and the saved video matches the preview.</p></div></details>
-    <details><summary>How many shaders are included?</summary><div class="body"><p>The bundled catalog contains 1,024 shader presets ported from RetroArch‑style sources, covering console and handheld emulation, arcade and monitor CRTs, home video, film and artistic looks. Preview thumbnails ship for 1,020 of them; the remaining four show a placeholder until selected.</p></div></details>
-    <details><summary>Why does a shader look different in the browser thumbnail than on the live preview?</summary><div class="body"><p>Thumbnails are precomputed images generated from a fixed test pattern. The live preview renders the real shader against your camera feed at your current resolution and frame rate, so detail such as phosphor masks and scanline spacing will differ.</p></div></details>
-    <details><summary>What do the Performance, Balanced and Quality presets do?</summary><div class="body"><p>They set the target frame rate: 30, 60 and 120 frames per second. Complex multi‑pass shaders may hold a steadier rate on Performance. Quality only reaches 120 Hz on ProMotion‑capable devices. You can switch presets without restarting the camera.</p></div></details>
+    <details><summary>How many shaders are included?</summary><div class="body"><p>Five effects are included — Camera Color, Sunset Glow, Flash Pop, Soft Focus and Split Mirror.</p></div></details>
+    <details><summary>Why does a shader look different in the browser thumbnail than on the live preview?</summary><div class="body"><p>Live tiles may refresh less frequently than the full camera preview. Check the full viewfinder before recording.</p></div></details>
+    <details><summary>What do the Performance, Balanced and Quality presets do?</summary><div class="body"><p>They set the target frame rate: 30, 60 and 120 frames per second. Choose Performance for a lower target frame rate.</p></div></details>
     <details><summary>Can I record Live Photos with a filter?</summary><div class="body"><p>Yes. Filtered Live Photos keep the filtered motion clip alongside the still. Live capture uses the same real‑time pipeline as video.</p></div></details>
     <details><summary>Can I edit a video or photo I already have?</summary><div class="body"><p>Existing photos can be edited through RasterLab's editing extension inside the Photos app (tap Edit, then the extensions menu). You can also share media into RasterLab from other apps using the Share sheet.</p></div></details>
     <details><summary>Does RasterLab work on iPad or Apple Watch?</summary><div class="body"><p>The app supports iPhone and iPad on iOS 26 or later. The RasterLab Remote watch app (watchOS 10.6 or later) acts as a remote shutter and status display for the iPhone app; it does not render shaders on the watch.</p></div></details>
     <details><summary>Is my footage uploaded anywhere?</summary><div class="body"><p>No. Captures are rendered and saved on your device. The app's privacy manifest declares no data collection and no tracking. See the <a href="../privacy/">privacy policy</a>.</p></div></details>
 
     <h3 id="live-filter-previews">Preview a look before applying it</h3>
-    <p>In the upcoming update, swipe the shelf’s category row to browse Favorites, Shorts and the other categories. Tap a tile to apply it in the camera. To compare looks before applying one, open Filter Library, tap an effect to preview it, then tap Apply when you’re ready.</p>
+    <p>Swipe the shelf’s category row to browse Favorites, Shorts and the other categories. Tap a tile to apply it in the camera. To compare looks before applying one, open Filter Library, tap an effect to preview it, then tap Apply when you’re ready.</p>
     <p>Filter Library starts with Live camera previews. You can switch to Catalog images or TV test card from the preview menu. Live thumbnail updates pause while recording.</p>
 
     <h2 id="troubleshooting">Troubleshooting</h2>
@@ -87,7 +87,7 @@
     <h3>Frame rate drops or the device gets warm</h3>
     <ul class="list">
       <li>Switch to the <strong>Balanced</strong> or <strong>Performance</strong> preset.</li>
-      <li>Prefer single‑pass shaders for long recordings; multi‑pass CRT emulations are the most demanding.</li>
+      <li>Try a single effect for long recordings.</li>
       <li>Thermal throttling is handled by iOS. Let the device cool and performance returns on its own.</li>
     </ul>
 
